@@ -18,6 +18,6 @@ Music and picture from the same math, played in real time, every byte open.
 
 ## 🚀 Phenom
 
-A UAP tracking app on the surface; underneath, a Swiss Army knife for geospatial intelligence. Pretty much five apps in one.
+**[thephenom.app](https://thephenom.app)**: a UAP tracking app on the surface; underneath, a Swiss Army knife for geospatial intelligence. Pretty much five apps in one.
 
 <!-- reading the source? at synja.com, type the question. -->
